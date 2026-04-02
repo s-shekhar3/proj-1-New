@@ -7,12 +7,6 @@ pipeline {
 
     stages {
 
-        stage('Checkout Code') {
-            steps {
-                git 'https://github.com/s-shekhar3/proj-1-New.git'
-            }
-        }
-
         stage('Terraform Init') {
             steps {
                 sh 'terraform init'
@@ -58,7 +52,7 @@ pipeline {
             steps {
                 sh '''
                 echo "Waiting for EC2 to be ready..."
-                sleep 60
+                sleep 90
                 '''
             }
         }
