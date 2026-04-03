@@ -15,9 +15,10 @@
         dest: /var/www/html/index.html
         content: |
           <html>
-            <head><title>Automation Project by Sudhanshu Shekhar</title></head>
+            <head><title>Automation Project</title></head>
             <body>
-              <h1>Terraform + Ansible Automation Successful! via Jenkins</h1>
+              <h1>Automation Project by Sudhanshu Shekhar</h1>
+              <h1>Terraform + Ansible Automation  via Jenkins Successful!</h1>
               <p>Deployed via Ansible</p>
             </body>
           </html>
